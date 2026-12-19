@@ -25,6 +25,8 @@ A data + AI platform on AWS. It ingests public cyber threat intelligence (CVEs, 
 
 _Architecture diagram, decision records and results are added here as each phase finishes._
 
+**Follow the decisions:** [decision log](decisions.md) · [cost log](cost-log.md) · [explored and dropped](explored.md) · [profile for AI assistants](PROFILE_FOR_AI.md)
+
 ### CyberKlept · private
 An identity-security platform, in active private development. _Case study coming._
 
@@ -33,6 +35,7 @@ An identity-security platform, in active private development. _Case study coming
 - **Decisions on record:** ADRs with "at small scale we would…" and "if we grow 10×…" sections.
 - **Measured AI:** retrieval and agent quality are measured with eval sets, not only demoed.
 - **Cost-aware:** serverless and pay-per-use first; every design states its monthly cost and how to tear it down.
+- **Decisions in public:** every phase ends by updating the decision and cost logs here, with numbers.
 
 ## Follow along
 Progress posts on LinkedIn, one per milestone. Demos and write-ups are linked here as they ship.
